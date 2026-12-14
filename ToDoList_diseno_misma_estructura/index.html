@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto13-Diego Ruiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header_main">
+        <h1>To do App</h1>
+    </header>
+    <main class="main_main">
+        <div class="container">
+            <form id="form">
+                <input type="text" placeholder="Escribe una nueva tarea..." id="input" class="form_input">
+                <button type="submit" class="form_button"> <span>Agregar tarea</span></button>
+            </form>
+            <div class="tasks-list" id="tasks-list"></div>
+        </div>
+        <template id="template">
+            <div class="task_main yellow">
+                <p>Tarea #1</p>
+                <div class="task_icons-group">
+                    <button class="task_action-btn task_undo-icon d-none" title="Volver a pendiente" aria-label="Volver a pendiente">↶</button>
+                    <button class="task_action-btn task_check-icon d-block" title="Completar tarea" aria-label="Completar tarea">✓</button>
+                    <button class="task_action-btn task_trash-icon" title="Eliminar tarea" aria-label="Eliminar tarea">🗑️</button>
+
+                </div>
+            </div>
+        </template>
+
+        <!-- <div class="alert"><span>No hay tareas pendientes</span></div> -->
+
+    </main>
+    <footer class="footer_main">
+        <p>Organiza tus tareas, un paso a la vez ✦</p>
+    </footer>
+
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
